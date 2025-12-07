@@ -101,6 +101,15 @@ export const PROJECTS_DATA: Project[] = [
   },
   {
     id: 5,
+    title: "Quizzo",
+    description: "Instant AI-powered quiz generator from any title.",
+    category: "Frontend",
+    tech: ["Gemini", "React"],
+    gradient: "from-lime-500 to-green-600",
+    link: "https://quizzo.shrish.in.net/"
+  },
+  {
+    id: 6,
     title: "Depression Detection AI using Text and Audio",
     description: "Multi-modal mental health analysis using advanced ML models for audio and text.",
     category: "AI/ML",
@@ -110,7 +119,7 @@ export const PROJECTS_DATA: Project[] = [
     link: "#"
   },
   {
-    id: 6,
+    id: 7,
     title: "VibePlayer",
     description: "Music Streaming Platform with YouTube Audio integration and playlist management.",
     category: "Frontend",
@@ -121,7 +130,7 @@ export const PROJECTS_DATA: Project[] = [
 
 
   {
-    id: 7,
+    id: 8,
     title: "PlayListify",
     description: "Bulk Spotify playlist management and organization tool.",
     category: "Frontend",
@@ -129,15 +138,7 @@ export const PROJECTS_DATA: Project[] = [
     gradient: "from-fuchsia-500 to-pink-600",
     link: "https://playlistify.shrish.in.net/"
   },
-  {
-    id: 8,
-    title: "Quizzo",
-    description: "Instant AI-powered quiz generator from any title.",
-    category: "Frontend",
-    tech: ["Gemini", "React"],
-    gradient: "from-lime-500 to-green-600",
-    link: "https://quizzo.shrish.in.net/"
-  },
+
   {
     id: 9,
     title: "Planno",
