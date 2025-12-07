@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 250 250 250;
+    --foreground: 23 23 23;
+    --primary-r: 124;
+    --primary-g: 58;
+    --primary-b: 237;
+  }
+
+  .dark {
+    --background: 10 10 10;
+    --foreground: 250 250 250;
+    --primary-r: 139;
+    --primary-g: 92;
+    --primary-b: 246;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply antialiased transition-colors duration-300;
+    background-color: rgb(var(--background));
+    color: rgb(var(--foreground));
+  }
+}
+
+@layer utilities {
+  .bg-grid-pattern {
+    background-size: 40px 40px;
+    background-image: linear-gradient(to right, rgba(128, 128, 128, 0.08) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(128, 128, 128, 0.08) 1px, transparent 1px);
+    mask-image: radial-gradient(circle at center, black 40%, transparent 100%);
+  }
+}
+
+@layer components {
+
+  /* Glass Card - Light Mode */
+  .glass-card {
+    @apply relative overflow-hidden rounded-2xl;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    backdrop-filter: blur(10px);
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark .glass-card {
+    background: rgba(23, 23, 23, 0.8);
+    border-color: rgba(38, 38, 38, 0.5);
+  }
+
+  .glass-card:hover {
+    border-color: rgba(124, 58, 237, 0.5);
+    box-shadow: 0 10px 40px -10px rgba(124, 58, 237, 0.2);
+  }
+
+  .dark .glass-card:hover {
+    border-color: rgba(139, 92, 246, 0.5);
+    box-shadow: 0 10px 40px -10px rgba(139, 92, 246, 0.2);
+  }
+
+  /* Profile Image */
+  .profile-image-wrapper {
+    @apply relative w-40 h-40 mx-auto mb-8;
+  }
+
+  .profile-image-wrapper::before {
+    content: '';
+    @apply absolute -inset-1 rounded-full opacity-75 blur-md;
+    background: linear-gradient(45deg, rgb(124, 58, 237), #ec4899);
+    animation: rotate-border 8s linear infinite;
+    transition: all 0.5s ease;
+  }
+
+  .dark .profile-image-wrapper::before {
+    background: linear-gradient(45deg, rgb(139, 92, 246), #ec4899);
+  }
+
+  .profile-image-wrapper:hover::before {
+    @apply opacity-100 blur-lg;
+  }
+
+  .profile-image-inner {
+    @apply w-full h-full rounded-full overflow-hidden relative z-10 p-[3px];
+  }
+}
+
+/* Animations */
+@keyframes rotate-border {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes gradient {
+
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Animation Delays */
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.3);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(139, 92, 246, 0.5);
+}
+
+/* Smooth timing */
+* {
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
