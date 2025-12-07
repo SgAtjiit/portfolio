@@ -37,7 +37,6 @@ next-env.d.ts
 
 # Vercel
 .vercel/
-.jpg
 # PWA files
 **/public/sw.js
 **/public/workbox-*.js
@@ -45,7 +44,6 @@ next-env.d.ts
 **/public/fallback-*.js
 
 # Personal data / sensitive content
-src/data/
 
 # Deprecated folders
 src/libs/
