@@ -70,11 +70,19 @@ export const PROJECTS_DATA: Project[] = [
     gradient: "from-violet-500 to-purple-600",
     link: "https://synapse.shrish.in.net/"
   },
-
   {
     id: 2,
+    title: "HateShield-bn",
+    description: "Bilingual hate speech detection from text,link and doc for safer online communities.",
+    category: "Full Stack",
+    tech: ["ML", "React", "Beautiful Soup", "Python", "NLP", "BERT", "FastApi"],
+    gradient: "from-orange-500 to-red-600",
+    link: "https://hateshieldbn.shrish.in.net/"
+  },
+  {
+    id: 3,
     title: "ScholarSync",
-    description: "Google Classroom integration with AI-powered App for intelligent study assistance.",
+    description: "Google Classroom integration with AI-powered App for intelligent study assistance for all your assignments.",
     category: "Full Stack",
     tech: ["MERN", "Gemini", "Google Classroom API"],
     featured: false,
@@ -82,7 +90,7 @@ export const PROJECTS_DATA: Project[] = [
     link: "https://scholarsync.shrish.in.net/"
   },
   {
-    id: 3,
+    id: 4,
     title: "QuickShow",
     description: "Modern movie booking platform with seamless Stripe payments.",
     category: "Full Stack",
@@ -90,15 +98,7 @@ export const PROJECTS_DATA: Project[] = [
     gradient: "from-rose-500 to-pink-600",
     link: "https://quickshow.shrish.in.net/"
   },
-  {
-    id: 4,
-    title: "HateShield-bn",
-    description: "Bilingual hate speech detection for safer online communities.",
-    category: "AI/ML",
-    tech: ["ML", "Beautiful Soup", "Python", "NLP", "BERT", "FastApi"],
-    gradient: "from-orange-500 to-red-600",
-    link: "https://hateshieldbn.shrish.in.net/"
-  },
+
   {
     id: 5,
     title: "Quizzo",
