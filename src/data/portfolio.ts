@@ -1,4 +1,4 @@
-import { Linkedin, Github, Mail, Code2, LucideIcon } from 'lucide-react';
+import { Linkedin, Github, Mail, Code2, FileText, LucideIcon } from 'lucide-react';
 
 // ==================== TYPES ====================
 export interface SocialLink {
@@ -49,6 +49,11 @@ export const PROFILE_DATA: ProfileData = {
       icon: Code2,
       href: "https://leetcode.com/u/Shrish_Gupta/",
       label: "LeetCode"
+    },
+    {
+      icon: FileText,
+      href: "https://drive.google.com/file/d/1CU9MF3O7_4iYo63jTKzu96SMEVaZXH8D/view?usp=sharing",
+      label: "Resume"
     },
     {
       icon: Mail,
