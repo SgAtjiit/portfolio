@@ -52,7 +52,7 @@ export const PROFILE_DATA: ProfileData = {
     },
     {
       icon: FileText,
-      href: "https://drive.google.com/file/d/1CU9MF3O7_4iYo63jTKzu96SMEVaZXH8D/view?usp=sharing",
+      href: "https://drive.google.com/file/d/1hMXypz8c4N327Lr5b_Cb_qMdMWby80zx/view?usp=sharing",
       label: "Resume"
     },
     {
